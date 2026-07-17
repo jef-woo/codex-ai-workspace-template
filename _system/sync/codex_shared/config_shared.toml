@@ -1,0 +1,14 @@
+# Add only portable, reviewed Codex settings to this file.
+#
+# Do not add:
+# - credentials or tokens
+# - absolute machine paths
+# - MCP secrets or local runtime commands
+# - trusted-project state
+# - model or service-tier assumptions that may not exist for other users
+# - elevated sandbox settings
+#
+# Example optional setting:
+#
+# [desktop]
+# localeOverride = "zh-CN"

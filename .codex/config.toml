@@ -1,0 +1,6 @@
+# 安全的工作区默认值。
+# 项目级 .codex/config.toml 可在可信项目中覆盖这些设置。
+
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
